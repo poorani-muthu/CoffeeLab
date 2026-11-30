@@ -1,3 +1,4 @@
+![Dashboard](Excel%20Dashboard_CSA.png)
 # Coffee Shop Sales Analysis (Excel)
 
 An Excel analysis of six months of sales (1 January to 30 June 2023) at three coffee shop locations: Astoria, Hell's Kitchen and Lower Manhattan.
