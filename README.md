@@ -1,8 +1,7 @@
 # CoffeeLab | When should the morning team be on the floor?
+[![View Dashboard](https://img.shields.io/badge/View_Dashboard-00796B?style=for-the-badge&logo=github&logoColor=white)](https://poorani-muthu.github.io/CoffeeLab/)
 
-**Poorani M · Retail operations · Excel, SQL, Python and Power BI**
-
-[Interactive dashboard](https://poorani-muthu.github.io/Sales-Data-Analysis/) · [Power BI source](case/powerbi/CoffeeLab.pbip) · [SQL](case/coffee.sql) · [Excel analysis](EXCEL.md) · [Workbook](Analyzed%20Coffee%20Shop%20Sales.xlsx)
+[Power BI source](case/powerbi/CoffeeLab.pbip) · [SQL](case/coffee.sql) · [Excel analysis](EXCEL.md) · [Workbook](Analyzed%20Coffee%20Shop%20Sales.xlsx)
 
 **Pilot an 8–11 am support shift at Hell’s Kitchen.** The three-hour block selected using January–April data covered 1,625 more recorded sales lines there in May–June than a hypothetical 7–10 am shift. This was the largest difference among the three stores. Keep total paid hours constant and monitor opening queues before expanding.
 
