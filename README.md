@@ -1,80 +1,39 @@
-![Dashboard](Excel%20Dashboard_CSA.png)
-# Coffee Shop Sales Analysis (Excel)
+# CoffeeLab | When should the morning team be on the floor?
 
-An Excel analysis of six months of sales (1 January to 30 June 2023) at three coffee shop locations: Astoria, Hell's Kitchen and Lower Manhattan.
+**Poorani M · Retail operations · Excel, SQL, Python and Power BI**
 
-**Data source:** [Maven Analytics Coffee Shop Sales](https://mavenanalytics.io/data-playground/coffee-shop-sales), a fictitious business (Maven Roasters). This is a practice project.
+[Interactive dashboard](https://poorani-muthu.github.io/Sales-Data-Analysis/) · [Power BI source](case/powerbi/CoffeeLab.pbip) · [SQL](case/coffee.sql) · [Excel analysis](EXCEL.md) · [Workbook](Analyzed%20Coffee%20Shop%20Sales.xlsx)
 
-## Business questions
+**Pilot an 8–11 am support shift at Hell’s Kitchen.** The three-hour block selected using January–April data covered 1,625 more recorded sales lines there in May–June than a hypothetical 7–10 am shift. This was the largest difference among the three stores. Keep total paid hours constant and monitor opening queues before expanding.
 
-1. How does revenue vary by store and month?
-2. When are the busiest hours and days?
-3. Which product categories bring in the most revenue?
-4. How fast is revenue growing month on month?
-5. What does an average day look like?
+![Comparison of three-hour staffing windows](case/pilot.png)
 
-## Workbook structure
+## Findings
 
-File: `Analyzed_Coffee_Shop_Sales.xlsx`
+- **Growth.** January to June revenue rose from $81,677.74 to $166,485.88 (+103.8%). Sales lines more than doubled from 17,314 to 35,352 while revenue per line moved from $4.72 to $4.71.
+- **Workload.** 10–11 am was the busiest hour with 18,545 lines over six months. The 8–11 am period accounted for 53,963 of 149,116 lines.
+- **Menu.** Coffee and tea contributed 66.74% of the $698,812.33 in recorded sales. Check supplies before peak service.
+- **Validation.** SQL evaluated 13 consecutive three-hour windows in each store. Each store selected 8–11 am in January–April. That window also ranked first in May–June. Shift times use local time and exclude the ending hour.
 
-| Sheet | Contents |
-|---|---|
-| `Revenue Reports` | Pivot tables, pivot charts and summary metrics |
-| `Transactions` | The `Sales` table: 149,116 transaction rows |
+| Store | May–June lines | 8–11 am | 7–10 am | Difference |
+|---|---:|---:|---:|---:|
+| Astoria | 23,460 | 7,019 | 6,535 | +484 |
+| Hell’s Kitchen | 23,365 | 9,490 | 7,865 | +1,625 |
+| Lower Manhattan | 22,054 | 8,337 | 8,064 | +273 |
+| Total | 68,879 | 24,846 | 22,464 | +2,382 |
 
-**Added columns:** `Revenue` (quantity x unit price), `Month`, `Day`, `Hour` and `Shift` (Morning before 12:00, Afternoon before 17:00, otherwise Evening).
+The selected block covers 36.07% of test lines. The comparison measures where existing sales occurred. It cannot estimate incremental sales or labour savings. The original Excel analysis had already explored the full period, so the chronological split is a retrospective stability check.
 
-## Reports
+## Test before rollout
 
-- Monthly revenue per store, with a column chart
-- Peak sales times: transaction count by hour and weekday, as a heat map
-- Revenue and share by product category, with a pie chart
-- Month-on-month revenue growth
-- Average daily sales by store and month
-- Headline averages (per day, month, Monday, coffee line and transaction row)
+Pair comparable weekdays at Hell’s Kitchen and randomise the support shift within pairs. Keep total hours fixed. Measure the 90th percentile wait time across 7–11 am and track abandoned queues, opening delays, sales per paid hour and overtime. Collect baseline variation and size the test before launch. Expand only if service improves without worsening the opening hour or increasing paid hours.
 
-## Key findings
+## Reproduce
 
-| Metric | Value |
-|---|---|
-| Total revenue | $698,812.33 |
-| Average revenue per day | $3,860.84 |
-| Average transactions per day | about 824 |
-| Average items sold per day | about 1,185 |
-| Average revenue per month | $116,468.72 |
-| Average revenue per transaction row | $4.69 |
+Run `py -3.11 case/run.py` to rebuild four CSV files and docs/index.html from the included compressed daily store, hour and category counts. The 20 checks include comparisons with the fixed embedded Power BI snapshot. Open case/powerbi/CoffeeLab.pbip in Desktop. The HTML comparison lets you vary the reference start. Power BI uses 7 am throughout.
 
-- **Growth:** monthly revenue rose from $81,677.74 in January to $166,485.88 in June (about 104%), despite a 6.8% dip in February, a shorter month.
-- **Peak hours:** 08:00 to 10:59 accounts for about 36% of transactions.
-- **Products:** Coffee (38.6%) and Tea (28.1%) together make up about two thirds of revenue.
-- **Stores:** performance is closely matched. Hell's Kitchen leads ($236,511), followed by Astoria ($232,244) and Lower Manhattan ($230,057).
+For a raw rebuild, download [Maven Analytics Coffee Shop Sales](https://mavenanalytics.io/data-playground/coffee-shop-sales), extract Coffee Shop Sales.xlsx, install openpyxl and run `py -3.11 case/extract.py "Coffee Shop Sales.xlsx"` followed by the normal command. The original workbook SHA-256 was 287d06d19f7a832d48f1deea7b149836fb32d591010f060bdcf8d1959653bfe1. All 30,789 grouped counts, quantities and cent values matched the repository's analysed Excel workbook.
 
-## Suggested actions
+Maven Roasters is a fictional NYC retailer. A sales line is a product record. Receipt and customer identifiers, costs, actual staffing, hours of operation and queue times are unavailable. Weekday totals cover more days than weekend totals. Avoid interpreting line counts as shoppers, baskets or all potential demand.
 
-- Plan staffing and stock around the 08:00 to 11:00 rush.
-- Protect availability of coffee and tea lines.
-- Test offers in the quieter hours after 18:00 and measure the effect before rolling them out.
-
-## Excel techniques used
-
-- Excel table with structured references
-- `SUMIFS`, `AVERAGEIFS`, `UNIQUE`, `FILTER`, `ROWS`, `TEXT`, `HOUR`, `IF`
-- Pivot tables and pivot charts
-- Data Model for daily averages
-- Conditional formatting (colour scales)
-
-## How to use
-
-1. Open the workbook in Microsoft Excel 365 for Windows (needed for dynamic arrays and the Data Model).
-2. After changing the data, choose **Data > Refresh All**.
-
-## Limitations
-
-- Six months of data cannot separate seasonality from underlying growth.
-- The data has no costs, so profit and margin are not analysed.
-- The data has no customer identifier, so repeat purchases are not analysed.
-- Each row is a transaction line as recorded; rows are not grouped into customer baskets.
-
-## Author
-
-Poorani M | [LinkedIn](https://linkedin.com/in/pooranimuthu29) | [GitHub](https://github.com/poorani-muthu)
+[Download CoffeeLab.pbix](https://raw.githubusercontent.com/poorani-muthu/Sales-Data-Analysis/main/CoffeeLab.pbix)

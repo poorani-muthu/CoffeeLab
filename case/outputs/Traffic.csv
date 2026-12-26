@@ -1,0 +1,87 @@
+﻿Store,DayType,Clock,LineN,UnitN,SalesN
+Hell's Kitchen,Weekday,06:00,1213,1703,5384.59
+Hell's Kitchen,Weekend,06:00,463,646,2146.58
+Lower Manhattan,Weekday,06:00,2073,3223,10281.1
+Lower Manhattan,Weekend,06:00,845,1293,4088.0
+Astoria,Weekday,07:00,3073,4305,14050.96
+Astoria,Weekend,07:00,1108,1560,4977.84
+Hell's Kitchen,Weekday,07:00,2457,3369,11452.4
+Hell's Kitchen,Weekend,07:00,998,1365,4508.65
+Lower Manhattan,Weekday,07:00,4129,6333,20356.0
+Lower Manhattan,Weekend,07:00,1663,2517,8180.62
+Astoria,Weekday,08:00,3595,4888,16412.56
+Astoria,Weekend,08:00,1371,1868,6393.34
+Hell's Kitchen,Weekday,08:00,4986,6980,22789.2
+Hell's Kitchen,Weekend,08:00,1923,2673,8755.24
+Lower Manhattan,Weekday,08:00,4157,6337,20511.71
+Lower Manhattan,Weekend,08:00,1622,2451,7837.82
+Astoria,Weekday,09:00,3708,5131,16806.44
+Astoria,Weekend,09:00,1375,1924,6377.13
+Hell's Kitchen,Weekday,09:00,4899,6803,23834.91
+Hell's Kitchen,Weekend,09:00,1868,2590,9039.38
+Lower Manhattan,Weekday,09:00,4249,6399,20805.58
+Lower Manhattan,Weekend,09:00,1665,2523,8306.09
+Astoria,Weekday,10:00,3800,5289,17393.94
+Astoria,Weekend,10:00,1491,2099,7032.18
+Hell's Kitchen,Weekday,10:00,4980,7082,23791.08
+Hell's Kitchen,Weekend,10:00,1977,2791,9814.73
+Lower Manhattan,Weekday,10:00,4605,6901,22369.14
+Lower Manhattan,Weekend,10:00,1692,2551,8272.32
+Astoria,Weekday,11:00,2484,3560,11259.17
+Astoria,Weekend,11:00,929,1332,4238.96
+Hell's Kitchen,Weekday,11:00,2615,3667,13091.6
+Hell's Kitchen,Weekend,11:00,983,1386,4834.94
+Lower Manhattan,Weekday,11:00,2023,2995,9487.97
+Lower Manhattan,Weekend,11:00,732,1095,3406.5
+Astoria,Weekday,12:00,2429,3493,11049.9
+Astoria,Weekend,12:00,1009,1462,4631.3
+Hell's Kitchen,Weekday,12:00,1751,2545,8108.95
+Hell's Kitchen,Weekend,12:00,691,999,3234.15
+Lower Manhattan,Weekday,12:00,2018,2995,9453.2
+Lower Manhattan,Weekend,12:00,810,1196,3715.29
+Astoria,Weekday,13:00,2504,3540,11588.12
+Astoria,Weekend,13:00,952,1354,4359.75
+Hell's Kitchen,Weekday,13:00,1908,2737,8770.25
+Hell's Kitchen,Weekend,13:00,717,1045,3299.85
+Lower Manhattan,Weekday,13:00,1834,2644,8551.45
+Lower Manhattan,Weekend,13:00,799,1119,3798.03
+Astoria,Weekday,14:00,2392,3364,10996.69
+Astoria,Weekend,14:00,927,1297,4178.58
+Hell's Kitchen,Weekday,14:00,1996,2856,8871.64
+Hell's Kitchen,Weekend,14:00,758,1086,3425.86
+Lower Manhattan,Weekday,14:00,2075,3132,10043.9
+Lower Manhattan,Weekend,14:00,785,1172,3788.07
+Astoria,Weekday,15:00,2463,3427,11297.55
+Astoria,Weekend,15:00,960,1327,4354.4
+Hell's Kitchen,Weekday,15:00,1814,2595,8227.3
+Hell's Kitchen,Weekend,15:00,691,980,3083.95
+Lower Manhattan,Weekday,15:00,2184,3293,10647.0
+Lower Manhattan,Weekend,15:00,867,1301,4122.9
+Astoria,Weekday,16:00,2580,3580,11595.25
+Astoria,Weekend,16:00,1019,1402,4515.6
+Hell's Kitchen,Weekday,16:00,1925,2682,8612.02
+Hell's Kitchen,Weekend,16:00,766,1069,3378.46
+Lower Manhattan,Weekday,16:00,2012,2967,9361.29
+Lower Manhattan,Weekend,16:00,791,1181,3660.13
+Astoria,Weekday,17:00,2438,3519,11336.55
+Astoria,Weekend,17:00,964,1390,4502.75
+Hell's Kitchen,Weekday,17:00,2027,2905,9201.55
+Hell's Kitchen,Weekend,17:00,791,1136,3587.95
+Lower Manhattan,Weekday,17:00,1841,2738,8363.12
+Lower Manhattan,Weekend,17:00,684,1012,3142.39
+Astoria,Weekday,18:00,2529,3581,11645.0
+Astoria,Weekend,18:00,934,1313,4306.3
+Hell's Kitchen,Weekday,18:00,1876,2772,8517.03
+Hell's Kitchen,Weekend,18:00,732,1082,3346.18
+Lower Manhattan,Weekday,18:00,1021,1496,4689.29
+Lower Manhattan,Weekend,18:00,406,582,1782.4
+Astoria,Weekday,19:00,2589,3613,12170.67
+Astoria,Weekend,19:00,976,1373,4772.98
+Hell's Kitchen,Weekday,19:00,1718,2436,7684.88
+Hell's Kitchen,Weekend,19:00,684,979,3081.48
+Lower Manhattan,Weekday,19:00,103,161,613.46
+Lower Manhattan,Weekend,19:00,22,33,123.21
+Hell's Kitchen,Weekday,20:00,380,562,1888.91
+Hell's Kitchen,Weekend,20:00,148,216,747.46
+Lower Manhattan,Weekday,20:00,57,76,224.22
+Lower Manhattan,Weekend,20:00,18,26,75.05

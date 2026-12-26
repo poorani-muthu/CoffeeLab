@@ -1,0 +1,39 @@
+Sales USD = SUM('Trend'[SalesN])
+
+Lines = SUM('Trend'[LineN])
+
+Units = SUM('Trend'[UnitN])
+
+USD per line = DIVIDE([Sales USD],[Lines])
+
+Store days = SUM('Trend'[DaysN])
+
+USD per store day = DIVIDE([Sales USD],[Store days])
+
+Hourly Sales USD = SUM('Traffic'[SalesN])
+
+Hourly Lines = SUM('Traffic'[LineN])
+
+Hourly Units = SUM('Traffic'[UnitN])
+
+Hourly Units per line = DIVIDE([Hourly Units],[Hourly Lines])
+
+Menu Sales USD = SUM('Menu'[SalesN])
+
+Menu Lines = SUM('Menu'[LineN])
+
+Menu Units = SUM('Menu'[UnitN])
+
+Menu USD per unit = DIVIDE([Menu Sales USD],[Menu Units])
+
+Test lines = SUM('Validation'[TotalN])
+
+Window lines = SUM('Validation'[HitN])
+
+Reference lines = SUM('Validation'[BaseN])
+
+Difference = SUM('Validation'[ChangeN])
+
+Best possible = SUM('Validation'[BestN])
+
+Coverage = DIVIDE([Window lines],[Test lines])

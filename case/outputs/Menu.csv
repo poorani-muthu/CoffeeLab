@@ -1,0 +1,163 @@
+﻿Store,Family,Period,LineN,UnitN,SalesN
+Hell's Kitchen,Coffee,2023-06,4846,7280,22013.85
+Astoria,Coffee,2023-06,4773,7090,21420.1
+Lower Manhattan,Coffee,2023-06,4382,7074,21355.05
+Astoria,Coffee,2023-05,4548,6733,20282.1
+Hell's Kitchen,Coffee,2023-05,4441,6641,20123.3
+Lower Manhattan,Coffee,2023-05,4074,6574,19957.45
+Astoria,Tea,2023-06,3880,5740,16225.0
+Hell's Kitchen,Coffee,2023-04,3443,5150,15511.6
+Astoria,Tea,2023-05,3690,5475,15441.9
+Astoria,Coffee,2023-04,3386,5038,15280.55
+Hell's Kitchen,Tea,2023-06,3581,5391,15217.75
+Lower Manhattan,Coffee,2023-04,3101,5022,15179.05
+Lower Manhattan,Tea,2023-06,3240,5270,14800.4
+Lower Manhattan,Tea,2023-05,3162,5178,14571.0
+Hell's Kitchen,Tea,2023-05,3424,5160,14526.95
+Hell's Kitchen,Coffee,2023-03,2890,4330,13115.15
+Astoria,Coffee,2023-03,2849,4157,12649.0
+Lower Manhattan,Coffee,2023-03,2543,4117,12539.45
+Astoria,Tea,2023-04,2736,4050,11401.9
+Lower Manhattan,Tea,2023-04,2402,3908,10994.0
+Hell's Kitchen,Tea,2023-04,2583,3881,10961.05
+Hell's Kitchen,Coffee,2023-01,2339,3506,10514.4
+Astoria,Coffee,2023-01,2321,3435,10386.8
+Lower Manhattan,Coffee,2023-01,2131,3414,10355.65
+Hell's Kitchen,Coffee,2023-02,2228,3313,9944.35
+Astoria,Coffee,2023-02,2148,3202,9725.75
+Astoria,Tea,2023-03,2318,3415,9640.0
+Lower Manhattan,Coffee,2023-02,1973,3174,9598.85
+Lower Manhattan,Tea,2023-03,1987,3251,9137.1
+Hell's Kitchen,Tea,2023-03,2194,3240,9133.55
+Astoria,Tea,2023-01,1894,2787,7827.95
+Hell's Kitchen,Tea,2023-01,1794,2733,7648.6
+Astoria,Tea,2023-02,1742,2581,7303.15
+Lower Manhattan,Tea,2023-02,1551,2562,7216.85
+Hell's Kitchen,Tea,2023-02,1701,2575,7213.4
+Lower Manhattan,Tea,2023-01,1570,2540,7145.4
+Lower Manhattan,Bakery,2023-06,1836,1875,6607.52
+Hell's Kitchen,Bakery,2023-06,1796,1807,6445.0
+Lower Manhattan,Bakery,2023-05,1774,1799,6352.02
+Astoria,Bakery,2023-06,1701,1749,6198.75
+Astoria,Drinking Chocolate,2023-06,1000,1480,6167.75
+Hell's Kitchen,Bakery,2023-05,1712,1726,6167.25
+Astoria,Bakery,2023-05,1655,1700,6046.25
+Astoria,Drinking Chocolate,2023-05,975,1435,5971.25
+Hell's Kitchen,Drinking Chocolate,2023-06,904,1374,5687.0
+Lower Manhattan,Drinking Chocolate,2023-06,790,1267,5251.25
+Hell's Kitchen,Drinking Chocolate,2023-05,833,1248,5193.5
+Lower Manhattan,Drinking Chocolate,2023-05,773,1247,5155.0
+Hell's Kitchen,Coffee beans,2023-06,164,192,4909.25
+Lower Manhattan,Bakery,2023-04,1355,1386,4886.25
+Hell's Kitchen,Bakery,2023-04,1299,1309,4670.45
+Astoria,Drinking Chocolate,2023-04,755,1104,4584.75
+Astoria,Bakery,2023-04,1217,1256,4465.0
+Hell's Kitchen,Coffee beans,2023-05,165,179,4084.0
+Hell's Kitchen,Drinking Chocolate,2023-04,643,975,4056.25
+Lower Manhattan,Bakery,2023-03,1127,1147,4053.38
+Hell's Kitchen,Bakery,2023-03,1109,1121,3987.45
+Astoria,Bakery,2023-03,1054,1090,3861.75
+Lower Manhattan,Drinking Chocolate,2023-04,547,873,3625.75
+Astoria,Drinking Chocolate,2023-03,572,851,3505.5
+Lower Manhattan,Drinking Chocolate,2023-03,527,847,3505.0
+Lower Manhattan,Bakery,2023-01,925,942,3315.05
+Hell's Kitchen,Drinking Chocolate,2023-03,521,777,3243.0
+Hell's Kitchen,Coffee beans,2023-04,120,134,3223.75
+Hell's Kitchen,Bakery,2023-01,868,876,3118.2
+Lower Manhattan,Bakery,2023-02,873,891,3114.72
+Astoria,Drinking Chocolate,2023-01,509,757,3110.25
+Astoria,Bakery,2023-01,850,872,3102.5
+Hell's Kitchen,Bakery,2023-02,833,839,2998.6
+Astoria,Drinking Chocolate,2023-02,489,724,2995.75
+Astoria,Bakery,2023-02,812,829,2925.5
+Hell's Kitchen,Drinking Chocolate,2023-01,436,650,2713.75
+Hell's Kitchen,Drinking Chocolate,2023-02,426,648,2692.75
+Lower Manhattan,Coffee beans,2023-06,121,123,2624.35
+Hell's Kitchen,Coffee beans,2023-01,91,105,2616.15
+Lower Manhattan,Drinking Chocolate,2023-01,388,608,2513.75
+Lower Manhattan,Drinking Chocolate,2023-02,380,592,2443.75
+Lower Manhattan,Coffee beans,2023-05,113,114,2405.35
+Astoria,Coffee beans,2023-06,116,116,2379.05
+Astoria,Coffee beans,2023-05,114,114,2279.6
+Hell's Kitchen,Coffee beans,2023-03,98,98,2092.95
+Lower Manhattan,Coffee beans,2023-04,93,94,1907.3
+Hell's Kitchen,Coffee beans,2023-02,82,82,1709.0
+Astoria,Coffee beans,2023-04,82,82,1693.65
+Lower Manhattan,Branded,2023-06,88,99,1622.0
+Lower Manhattan,Coffee beans,2023-03,75,75,1591.85
+Astoria,Coffee beans,2023-03,78,78,1571.4
+Astoria,Branded,2023-06,69,69,1371.0
+Lower Manhattan,Coffee beans,2023-01,69,70,1367.8
+Lower Manhattan,Coffee beans,2023-02,60,60,1334.3
+Lower Manhattan,Branded,2023-05,80,81,1334.0
+Astoria,Coffee beans,2023-01,59,59,1261.3
+Hell's Kitchen,Loose Tea,2023-06,122,122,1126.8
+Lower Manhattan,Branded,2023-04,60,66,1068.0
+Astoria,Branded,2023-05,50,50,1037.0
+Astoria,Coffee beans,2023-02,53,53,1034.2
+Hell's Kitchen,Loose Tea,2023-05,108,108,988.1
+Astoria,Branded,2023-04,52,52,957.0
+Lower Manhattan,Loose Tea,2023-06,97,97,912.1
+Lower Manhattan,Flavours,2023-06,702,1120,896.0
+Astoria,Branded,2023-01,42,42,858.0
+Lower Manhattan,Flavours,2023-05,664,1064,851.2
+Lower Manhattan,Branded,2023-01,43,47,846.0
+Lower Manhattan,Branded,2023-03,44,50,810.0
+Astoria,Branded,2023-03,41,41,759.0
+Astoria,Loose Tea,2023-06,79,79,731.75
+Hell's Kitchen,Loose Tea,2023-04,79,79,729.2
+Lower Manhattan,Loose Tea,2023-05,77,77,717.15
+Hell's Kitchen,Flavours,2023-06,579,879,703.2
+Astoria,Loose Tea,2023-05,74,74,689.9
+Hell's Kitchen,Flavours,2023-05,542,813,650.4
+Lower Manhattan,Flavours,2023-04,500,808,646.4
+Hell's Kitchen,Loose Tea,2023-03,69,69,629.7
+Astoria,Loose Tea,2023-04,60,60,559.2
+Lower Manhattan,Loose Tea,2023-03,58,58,542.85
+Lower Manhattan,Loose Tea,2023-04,58,58,540.75
+Lower Manhattan,Branded,2023-02,34,35,528.0
+Hell's Kitchen,Loose Tea,2023-01,57,57,520.9
+Hell's Kitchen,Branded,2023-05,30,30,518.0
+Lower Manhattan,Flavours,2023-03,398,641,512.8
+Hell's Kitchen,Flavours,2023-04,401,605,484.0
+Astoria,Branded,2023-02,25,25,475.0
+Astoria,Loose Tea,2023-03,51,51,474.4
+Lower Manhattan,Loose Tea,2023-02,50,50,468.4
+Hell's Kitchen,Loose Tea,2023-02,50,50,466.65
+Lower Manhattan,Flavours,2023-01,348,569,455.2
+Hell's Kitchen,Packaged Chocolate,2023-06,52,52,434.23
+Hell's Kitchen,Branded,2023-06,27,27,420.0
+Hell's Kitchen,Flavours,2023-03,344,521,416.8
+Astoria,Flavours,2023-06,348,511,408.8
+Lower Manhattan,Flavours,2023-02,318,507,405.6
+Astoria,Flavours,2023-05,341,505,404.0
+Astoria,Loose Tea,2023-01,43,43,395.95
+Lower Manhattan,Packaged Chocolate,2023-06,40,40,377.02
+Lower Manhattan,Loose Tea,2023-01,41,41,377.0
+Lower Manhattan,Packaged Chocolate,2023-05,41,41,356.9
+Hell's Kitchen,Branded,2023-04,24,24,354.0
+Hell's Kitchen,Packaged Chocolate,2023-05,39,39,347.43
+Astoria,Loose Tea,2023-02,37,37,342.8
+Hell's Kitchen,Flavours,2023-02,256,400,320.0
+Hell's Kitchen,Packaged Chocolate,2023-04,37,37,313.84
+Lower Manhattan,Packaged Chocolate,2023-04,34,34,311.83
+Hell's Kitchen,Flavours,2023-01,248,378,302.4
+Astoria,Flavours,2023-04,244,360,288.0
+Astoria,Packaged Chocolate,2023-05,28,28,276.76
+Hell's Kitchen,Packaged Chocolate,2023-03,29,29,259.97
+Astoria,Packaged Chocolate,2023-04,24,24,247.56
+Astoria,Flavours,2023-03,204,303,242.4
+Hell's Kitchen,Branded,2023-02,14,14,232.0
+Hell's Kitchen,Branded,2023-03,13,13,232.0
+Astoria,Flavours,2023-01,180,271,216.8
+Lower Manhattan,Packaged Chocolate,2023-02,24,24,209.58
+Astoria,Flavours,2023-02,173,256,204.8
+Hell's Kitchen,Packaged Chocolate,2023-01,24,24,200.25
+Lower Manhattan,Packaged Chocolate,2023-03,23,23,196.25
+Hell's Kitchen,Branded,2023-01,11,11,186.0
+Astoria,Packaged Chocolate,2023-06,19,19,180.91
+Lower Manhattan,Packaged Chocolate,2023-01,18,18,167.58
+Astoria,Packaged Chocolate,2023-01,15,15,154.11
+Hell's Kitchen,Packaged Chocolate,2023-02,16,16,143.05
+Astoria,Packaged Chocolate,2023-03,13,13,131.98
+Astoria,Packaged Chocolate,2023-02,11,11,98.39
